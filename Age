@@ -1,0 +1,15 @@
+import java.util.Scanner;
+public class Age{
+    
+
+    public static void main(String[]args){
+     
+   Scanner input=newscanner(System.in);
+  system.out.println("input your present age")
+int presentAge=inputnextint[]:
+int ageNextyear=presentage+1;
+system.out.println("your presentage is %d years,you will be %years next years!%n,presentAge,ageNext years);
+
+}
+
+  }
